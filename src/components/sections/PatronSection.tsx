@@ -18,6 +18,13 @@ const PatronSection = () => {
   return (
     <Container className="pt-[80px] pb-[120px] bg-map-grey">
       <h2 className="text-[44px] font-light text-center sm:text-left pb-10">
+        Principal Donors
+      </h2>
+      <div className="flex flex-col gap-2 pb-16 text-[24px] text-night text-center sm:text-left">
+        <p>Stuart &amp; Geraldine Mitchell (Festival)</p>
+        <p>Gareth &amp; Julia Earl (Schools Programme)</p>
+      </div>
+      <h2 className="text-[44px] font-light text-center sm:text-left pb-10">
         Founder Patrons
       </h2>
       <div className="flex flex-col gap-4 pb-10 max-w-[800px]">
